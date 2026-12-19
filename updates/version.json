@@ -1,0 +1,16 @@
+{
+  "standard": {
+    "versionCode": 58,
+    "versionName": "1.5.7-folders-4",
+    "size": 25254472,
+    "sha256": "d5bcc33d441f3cce067e2008015447fdc981991fbe563cd8fc7ec583e3cf4174",
+    "url": "Shirim-standard-58.apk"
+  },
+  "filtered": {
+    "versionCode": 58,
+    "versionName": "1.5.7-folders-4",
+    "size": 25254472,
+    "sha256": "3d68f3b8e157e6f94b0ab399e20b55851b2cb352b6f084638eef60ab6a1729fd",
+    "url": "Shirim-filtered-58.apk"
+  }
+}
